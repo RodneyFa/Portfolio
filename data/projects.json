@@ -1,8 +1,8 @@
 {
   "projects": [
     {
-      "id": "design-system",
-      "title": "Design System",
+      "id": "project brief",
+      "title": "Project Brief",
       "subtitle": "Creating unified experiences across a complex product ecosystem",
       "description": "Building a comprehensive design system that covers a suite of products from SaaS to on-prem, unifying product, UX and Dev teams while embedding accessibility standards throughout the organization.",
       "url": "design-system.html",
@@ -26,41 +26,8 @@
         { "filename": "design-system-featured-4", "alt": "Custom icon library with 500+ icons" },
         { "filename": "design-system-featured-5", "alt": "Reusable UI components and patterns" },
         { "filename": "design-system-featured-6", "alt": "Documentation and implementation guidelines" },
-        { "filename": "design-system-featured-7", "alt": "Design system adoption and impact metrics" }
-      ],
-      "carouselMetadata": [
-        {
-          "label1": "Role",
-          "value1": "UX Director / Designer",
-          "label2": "Timeline",
-          "value2": "18 months",
-          "label3": "Team",
-          "value3": "2 UX, 2 Devs"
-        },
-        {
-          "label1": "Methodology",
-          "value1": "Atomic design approach with component-based architecture"
-        },
-        {
-          "label1": "Tokens",
-          "value1": "Cross-platform design tokens for unified brand experience"
-        },
-        {
-          "label1": "Icons",
-          "value1": "500+ consistent visual elements giving our organization total ownership over the set"
-        },
-        {
-          "label1": "Responsive Components",
-          "value1": "136 documented UI elements used by 29 teams"
-        },
-        {
-          "label1": "Templates",
-          "value1": "Templates streamline the UX design process across teams"
-        },
-        {
-          "label1": "Accessibility",
-          "value1": "Accessibility in our system ensures inclusive, high-quality experiences for our entire user base"
-        }
+        { "filename": "design-system-featured-7", "alt": "Design system adoption and impact metrics" },
+        { "filename": "design-system", "alt": "Design system interface overview" }
       ]
     },
     {
