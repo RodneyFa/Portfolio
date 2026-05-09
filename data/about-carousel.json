@@ -7,26 +7,13 @@
       "description": "Glad you're here, nice to see you",
       "backgroundClass": "about-design"
     },
-    {
-      "id": "about-background",
-      "dataCard": "about-background",
-      "title": "Hey it's me again! &nbsp;&nbsp;😂",
-      "description": "Last track day at HPR, I got a new personal best of 2 minutes flat. Not bad.",
-      "backgroundClass": "about-background"
-    },
+   
     {
       "id": "about-creative",
       "dataCard": "about-creative",
       "title": "Something I captured &nbsp;&nbsp;📸",
       "description": "One of my favorite captures to date, because of the patience it took.",
       "backgroundClass": "about-creative"
-    },
-    {
-      "id": "about-personal",
-      "dataCard": "about-personal",
-      "title": "Something I'm making &nbsp;&nbsp;🎨",
-      "description": "This is my latest painting. Follow me on other platforms to watch me finish it.",
-      "backgroundClass": "about-personal"
     }
   ]
 }

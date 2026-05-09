@@ -3,12 +3,11 @@
     {
       "category": "Computer",
       "title": "Computer",
-      "description": "Basically, whatever it takes to get the job done ;). Proficient on both MAC and PC.",
+      "description": "Basically, whatever it takes to get the job done ;).",
       "skills": [
         "AI / Vibe Coding",
         "Terminal",
-        "Figma",
-        "Adobe Creative Cloud (All)",
+        "Adobe Creative Cloud (Video and Photography Softwares)",
         "Sketch",
         "Apple",
         "Microsoft"
@@ -19,47 +18,33 @@
       "title": "Creative",
       "skills": [
         "Concepting",
-        "Usability & Wireframing",
-        "Interactive & Print",
-        "Logo & Identity",
         "Typography",
-        "Icons & Information Systems",
         "Storyboarding",
         "Illustration",
         "Motion",
-        "Audio Editing & Production",
-        "Some 3D"
+        "Video Editing & Production",
+        "Photo Editing"
       ]
     },
     {
       "category": "Development",
       "title": "Development",
       "skillLevels": {
-        "Expert": [
-          "HTML",
+        "Intermediate": [
           "CSS",
           "JavaScript",
+          "React",
+          "HTML",
           "jQuery",
-          "WordPress",
-          "Bootstrap",
-          "Sass",
-          "Less"
-        ],
-        "Intermediate": [
-          "Ruby",
-          "Ember",
-          "Play",
-          "Gulp",
           "Git",
           "NPM",
           "Node",
-          "Jekyll"
+          "Python"
+          
         ],
         "Beginner": [
-          "Objective-C",
-          "Java",
-          "Angular",
-          "React"
+          "C+",
+          "Java"
         ]
       }
     },

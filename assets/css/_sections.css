@@ -175,7 +175,7 @@
     position: relative;
     padding: 0;
     overflow: hidden;
-    min-height: 400px;
+    min-height: 600px;
     background: transparent;
     backdrop-filter: none;
     -webkit-backdrop-filter: none;
@@ -337,7 +337,10 @@ body:not([data-theme="dark"]) [data-card="style-guide-sample"] .project-bg-image
 
 /* About carousel card images - using dedicated about-me images */
 [data-card="about-design"] .project-bg-image {
-    background-image: url('../images/about-me-1.png');
+    background-image: url('../images/Portfolio_pic.JPG');
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 [data-card="about-background"] .project-bg-image {
@@ -345,7 +348,10 @@ body:not([data-theme="dark"]) [data-card="style-guide-sample"] .project-bg-image
 }
 
 [data-card="about-creative"] .project-bg-image {
-    background-image: url('../images/about-me-3.png');
+    background-image: url('../images/Elvis.png');
+   width: 100%;
+    height: 100%;
+    object-fit: contain;
 }
 
 [data-card="about-personal"] .project-bg-image {
@@ -400,7 +406,7 @@ body:not([data-theme="dark"]) .project-card-featured .project-link-text::after {
 
 .about-content {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 2fr;
     gap: 80px;
     align-items: start;
 }
@@ -412,13 +418,13 @@ body:not([data-theme="dark"]) .project-card-featured .project-link-text::after {
 
 .about-image {
     width: 100%;
-    height: 400px;
+    height: 600px;
     background: rgba(21, 181, 255, 0.1);
     border-radius: 20px;
     backdrop-filter: blur(10px);
     display: flex;
-    align-items: center;
-    justify-content: center;
+    align-items: flex-end;
+    justify-content: flex-end;
     font-size: 72px;
     color: #15B5FF;
 }
