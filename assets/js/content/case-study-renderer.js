@@ -16,14 +16,16 @@ async function initCaseStudyContent() {
     const currentPath = window.location.pathname;
     let caseStudyId = null;
 
-    if (currentPath.includes('Website for SimShot Photography')) {
-        caseStudyId = 'Website for SimShot Photography';
+    if (currentPath.includes('design-system')) {
+        caseStudyId = 'design-system';
     } else if (currentPath.includes('product-suite')) {
         caseStudyId = 'product-suite';
     } else if (currentPath.includes('ai-strategy')) {
         caseStudyId = 'ai-strategy';
     } else if (currentPath.includes('research-strategy')) {
         caseStudyId = 'research-strategy';
+    } else if (currentPath.includes('project-brief')) {
+        caseStudyId = 'project-brief';
     }
 
     // Only run on case study pages

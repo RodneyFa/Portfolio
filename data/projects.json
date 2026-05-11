@@ -1,13 +1,13 @@
 {
   "projects": [
     {
-      "id": "project brief",
+      "id": "design-system",
       "title": "Project Brief",
-      "subtitle": "Creating unified experiences across a complex product ecosystem",
-      "description": "Building a comprehensive design system that covers a suite of products from SaaS to on-prem, unifying product, UX and Dev teams while embedding accessibility standards throughout the organization.",
+      "subtitle": "Creating web-apps that are mordern with simple achitecture for easy maintainance",
+      "description": "Built a Web-app for a client that photographs weddings and events. Designed, developed, and launched a modern web-app that streamlined client interactions and showcased their portfolio, resulting in increased bookings and improved customer satisfaction.",
       "url": "design-system.html",
-      "ariaLabel": "View Design System Case Study",
-      "category": "Design Systems",
+      "ariaLabel": "View Project Brief Case Study",
+      "category": "Project Brief",
       "year": 2024,
       "tags": ["UX", "Design Systems", "Accessibility", "Enterprise Software", "Design Tokens", "Component Library"],
       "seo": {
@@ -26,8 +26,7 @@
         { "filename": "design-system-featured-4", "alt": "Custom icon library with 500+ icons" },
         { "filename": "design-system-featured-5", "alt": "Reusable UI components and patterns" },
         { "filename": "design-system-featured-6", "alt": "Documentation and implementation guidelines" },
-        { "filename": "design-system-featured-7", "alt": "Design system adoption and impact metrics" },
-        { "filename": "design-system", "alt": "Design system interface overview" }
+        { "filename": "design-system-featured-7", "alt": "Design system adoption and impact metrics" }
       ]
     },
     {

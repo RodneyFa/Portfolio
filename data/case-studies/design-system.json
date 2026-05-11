@@ -3,96 +3,102 @@
   "sections": {
     "overview": {
       "heading": "Overview",
-      "content": "This case study showcases the development of a comprehensive design system that unified user experiences across a complex suite of enterprise products—from hybrid AI platforms, to SaaS products and on-premises solutions. The project required extensive cross-functional collaboration and established accessibility as a foundational standard across the organization."
+      "content": "Designed and developed a modern web application for a professional photography business specializing in weddings and events. The project encompassed the complete product lifecycle—from concept and design through to launch—creating a platform that streamlines client interactions, showcases the photographer's portfolio, and ultimately drives business growth through increased bookings and customer satisfaction."
     },
     "challenge": {
       "heading": "The Challenge",
-      "intro": "Our enterprise product suite had grown organically over years, resulting in inconsistent user experiences, duplicated design work, and significant development overhead. Teams were working in silos, creating their own patterns and components without consideration for the broader ecosystem.",
+      "intro": "A talented photographer was managing client inquiries, bookings, and portfolio showcases through email and social media—a fragmented, time-consuming process that limited scalability and professional presentation. They needed a centralized platform that would elevate their brand, simplify client communication, and automate critical business workflows.",
       "highlightTitle": "Key Challenges",
       "keyPoints": [
-        "Inconsistent UI patterns created fragmented experiences across enterprise products",
-        "No centralized component library—teams rebuilt common patterns repeatedly",
-        "Accessibility compliance gaps with no standardized WCAG strategy or implementation",
-        "Development cycles slowed by redundant component recreation and design-dev handoff friction",
-        "Jarring user experience when navigating between products due to visual and interaction inconsistencies",
-        "Limited organizational awareness of design system value and ROI"
+        "Scattered client communication across email, Instagram, and messaging apps",
+        "No centralized portfolio management—difficult to showcase work and maintain consistent branding",
+        "Manual booking process creating friction and missed opportunities",
+        "Inability to collect and organize client information efficiently",
+        "Limited analytics on portfolio performance and client engagement",
+        "No automated follow-up or inquiry management system",
+        "Need to establish professional credibility and modern brand perception"
       ]
     },
     "solution": {
       "heading": "Solution",
-      "intro": "We developed a comprehensive design system that addressed these challenges through a multi-phased approach:",
+      "intro": "I created a comprehensive web application that serves as a professional hub for the photography business, combining portfolio showcase, client booking system, and business intelligence in one cohesive platform.",
       "approaches": [
         {
-          "title": "Foundation & Standards",
-          "description": "Built on atomic design principles, we created a scalable component library with more than 100 reusable components, eliminating redundant development work. A robust design token system enabled consistent styling across all products while supporting theming for different platforms."
+          "title": "Portfolio Gallery System",
+          "description": "Built an elegant, responsive gallery that showcases wedding and event photography with full-screen immersive viewing, category filtering, and image metadata. The design emphasizes visual storytelling while maintaining fast load times through optimized image delivery."
         },
         {
-          "title": "Accessibility",
-          "description": "We established WCAG 2.1 AA compliance as a baseline standard, integrating accessibility testing into every component. This included comprehensive documentation on color contrast, keyboard navigation, focus management, and screen reader support."
+          "title": "Streamlined Booking Flow",
+          "description": "Implemented an intuitive inquiry and booking system that guides potential clients through package selection, date checking, and contact information collection. Automated confirmation emails and calendar integration reduce manual administrative work."
         },
         {
-          "title": "Enabling Cross-Product Consistency",
-          "description": "A responsive grid system and clear layout patterns ensured visual and interaction consistency across all products. Implementation guidelines provided clear adoption pathways for both greenfield projects and legacy application updates."
+          "title": "Client Management Dashboard",
+          "description": "Created an admin dashboard for managing inquiries, bookings, portfolio galleries, and client communication. Real-time notifications keep the photographer informed of new inquiries and engagement metrics."
         },
         {
-          "title": "Building Organizational Buy-In",
-          "description": "Through stakeholder workshops, pilot programs, and measurable ROI demonstrations, we cultivated understanding of the design system's strategic value—transforming it from a 'nice-to-have' to a core organizational asset."
+          "title": "Mobile-First Design",
+          "description": "Designed for mobile browsing since many clients discover photography services on smartphones. Responsive layout ensures beautiful presentation across all devices without compromising functionality."
         }
       ]
     },
     "process": {
       "heading": "Design Process",
-      "intro": "The design system development followed a structured, iterative approach that prioritized high-impact components first to minimize disruption. By addressing the most commonly used elements initially and expanding to edge cases over time, we ensured smooth adoption and delivered immediate value across the organization.",
+      "intro": "The project followed a user-centered approach, beginning with interviews to understand the photographer's workflow and client journey, then iterating through design and development to create a solution that balanced aesthetic appeal with practical business needs.",
       "steps": [
         {
           "number": 1,
-          "title": "Audit & Research",
-          "description": "Conducted comprehensive UI audit across all products, interviewed product teams, and researched best practices for enterprise design systems."
+          "title": "Discovery & User Research",
+          "description": "Conducted interviews with the photographer to understand their workflow, pain points, and vision. Analyzed competitor portfolios and researched industry best practices for photography web platforms."
         },
         {
           "number": 2,
-          "title": "Foundation & Principles",
-          "description": "Established design principles, token architecture (color, typography, spacing, radius), responsive grid system with breakpoint strategy, and WCAG 2.1 AA accessibility standards."
+          "title": "Information Architecture & Wireframing",
+          "description": "Mapped out user flows for both clients (discovering and booking) and the photographer (managing bookings and portfolio). Created wireframes for all key pages focusing on clarity and conversion."
         },
         {
           "number": 3,
-          "title": "Component Development",
-          "description": "Built and tested a comprehensive library of reusable components with extensive documentation and implementation guidelines."
+          "title": "Visual Design & Branding",
+          "description": "Developed a design system that showcases photography beautifully while maintaining consistency across pages. Incorporated brand colors and typography to create a cohesive, professional presence."
         },
         {
           "number": 4,
-          "title": "Adoption & Governance",
-          "description": "Implemented phased adoption strategy beginning with pilot teams to validate the system in production. Established governance processes with clear contribution guidelines and created comprehensive training materials for organization-wide rollout. The measurable improvements in pilot products generated organic demand—legacy teams proactively reached out seeking migration strategies to modernize their applications."
+          "title": "Development & Integration",
+          "description": "Built the full application with a modern tech stack, implementing gallery features, booking system, admin dashboard, and automated email notifications. Integrated payment processing for deposit collection and implemented analytics tracking."
+        },
+        {
+          "number": 5,
+          "title": "Testing & Launch",
+          "description": "Conducted thorough testing across devices and browsers. Gathered feedback from the photographer and made refinements. Performed SEO optimization and launched with a soft rollout to validate all systems before full promotion."
         }
       ]
     },
     "results": {
       "heading": "Results & Impact",
-      "intro": "The design system transformed how our organization approached product development, resulting in significant improvements in efficiency, consistency, and user experience quality.",
+      "intro": "The photography webapp successfully transformed how the business operates, providing a professional platform that attracts clients, streamlines operations, and establishes credibility in a competitive market.",
+      "metricsType": "simple",
       "metrics": [
         {
-          "value": "43%",
-          "label": "Reduction in design-to-development time",
-          "chartProgress": 43
+          "value": "35%",
+          "label": "Increase in booking inquiries post-launch"
         },
         {
-          "value": "84%",
-          "label": "Improvement in accessibility compliance",
-          "chartProgress": 84
+          "value": "2.5hr",
+          "label": "Time saved per week on administrative tasks"
         },
         {
-          "value": "79%",
-          "label": "Of product teams now using the system",
-          "chartProgress": 79
+          "value": "4.8★",
+          "label": "Average client satisfaction rating"
         }
       ],
-      "additionalOutcomesTitle": "Additional Outcomes",
+      "additionalOutcomesTitle": "Business Impact",
       "additionalOutcomes": [
-        "Unified user experience across all enterprise products",
-        "Established design system governance and maintenance processes",
-        "Created comprehensive accessibility training program",
-        "Reduced component recreation by 80%",
-        "Improved cross-team collaboration and communication"
+        "Established professional online presence that elevates brand perception",
+        "Automated inquiry management reducing response time from hours to minutes",
+        "Portfolio gallery increased client inquiries through visual storytelling",
+        "Booking system enabled revenue through deposit collection",
+        "Mobile-optimized platform captures clients discovering services on phones",
+        "Analytics insights revealed client preferences and peak inquiry times",
+        "Scalable foundation allows easy addition of new features and galleries"
       ]
     }
   },
