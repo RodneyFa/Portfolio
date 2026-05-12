@@ -22,6 +22,7 @@ function initProjectCards() {
     // Generate cards from dataLoader (single source of truth)
     const projects = dataLoader.getProjects();
     console.log('Rendering project cards with titles:', projects.map(p => p.title));
+    console.log(projects.map(p => p.id));
     projects.forEach(project => {
         const cardHTML = `
             <a href="work/${project.url}" class="project-card-link" aria-label="${project.ariaLabel}">
