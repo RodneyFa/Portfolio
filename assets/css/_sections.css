@@ -303,14 +303,15 @@
 }
 
 
-.project-card-link:hover .project-card-featured {
+/*.project-card-link:hover .project-card-featured {
     /* Lift effect and shadows removed */
-}
+/*}*/
 
 /* Dark mode hover - shadows removed */
-[data-theme="dark"] .project-card-link:hover .project-card-featured {
+/* [data-theme="dark"] .project-card-link:hover .project-card-featured {
     /* Shadows removed */
-}
+/*} 
+*/
 
 .project-card-link:hover .project-content-overlay {
     min-height: 50%;
