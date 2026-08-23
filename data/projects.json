@@ -1,11 +1,11 @@
 {
   "projects": [
     {
-      "id": "design-system",
+      "id": "simshot-photography-webpage",
       "title": "SimShot Photography Website",
       "subtitle": "Creating web-apps that are mordern with simple achitecture for easy maintainance",
       "description": "Built a Web-app for a client that photographs weddings and events. Designed, developed, and launched a modern web-app that streamlined client interactions and showcased their portfolio, resulting in increased bookings and improved customer satisfaction.",
-      "url": "design-system.html",
+      "url": "simshot-photography-webpage.html",
       "ariaLabel": "View SimShot Photography Website Case Study",
       "category": "SimShot Photography Website",
       "year": 2024,
