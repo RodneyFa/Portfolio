@@ -39,61 +39,64 @@
               }
             ]
       },
-    "process": {
-        "heading": "Design Process",
-        "intro": "With no existing brief to follow, the process started with research rather than design, using what I learned to define both the visual identity and the site's structure before building anything.",
-        "steps": [
-              {
-                "number": 1,
-                "title": "Discovery & Research",
-                "description": "Since the client had no existing website or defined requirements, I began by researching their industry, competitors, and target customers to understand what a premium experience should look and feel like in this space."
-              },
-              {
-                "number": 2,
-                "title": "Visual Identity",
-                "description": "I used the client's existing black and white logo as a starting point for the site's colour palette, introducing gold as an accent to create a more elegant, premium feel. AI tools helped accelerate exploration of colour and design references, which I refined into a cohesive visual direction built around elegance, boldness, and sophistication."
-              },
-              {
-                "number": 3,
-                "title": "Structuring the User Journey",
-                "description": "I mapped out a simple site architecture focused on a single clear goal: guiding visitors from the landing page to booking the client's service with as little friction as possible."
-              },
-              {
-                "number": 4,
-                "title": "Building & Refining",
-                "description": "I built the site using the client's own photography, considered typography and calligraphy, and testimonials to reinforce trust and premium quality throughout the experience."
-              }
-        ]
-      },
+      "process": {
+          "heading": "Design Process",
+          "intro": "The project was built in two distinct phases roughly two months apart: an initial scaffold establishing the core structure and design system, followed by a content and functionality expansion once real client photography and booking needs were finalised.",
+          "steps": [
+                {
+                  "number": 1,
+                  "title": "Foundation & Design System",
+                  "description": "I built the site on Next.js with a statically exported output, and established the core design system early through CSS custom properties, a near black and gold colour palette, and a paired serif and sans-serif typeface combination. This foundation, including a shared animation easing curve and accessibility considerations like reduced motion support, was set up before any real content existed."
+                },
+                {
+                  "number": 2,
+                  "title": "Structural Patterns",
+                  "description": "Rather than relying on a component library, I hand rolled the layout system so I could keep full control over the editorial feel. Every page follows the same structure: a full bleed hero image with a gradient overlay, followed by stacked content sections. I also separated content from layout, storing gallery image positions as data rather than hardcoding them into components, so the masonry grid could be adjusted without touching component code."
+                },
+                {
+                  "number": 3,
+                  "title": "Responsive Behaviour",
+                  "description": "Rather than relying purely on CSS media queries, I tracked the viewport width directly in JavaScript against a mobile breakpoint. This let key components branch their layout entirely on mobile, most notably the gallery, which renders a completely different grid structure between desktop and mobile rather than simply reflowing the same layout at a smaller size."
+                },
+                {
+                  "number": 4,
+                  "title": "Content Expansion",
+                  "description": "After the initial scaffold, I paused before returning roughly two months later to build out the Weddings and Graduations pages, incorporate real client photography, and add testimonials. This gap allowed the core structure to be proven out before investing in content heavy pages."
+                },
+                {
+                  "number": 5,
+                  "title": "Custom Booking System",
+                  "description": "The site initially relied on an external booking link. I later replaced this with a custom built booking page backed by Firebase, giving the client a fully integrated booking experience rather than sending customers off site to complete it."
+                }
+          ]
+    },
     "results": {
-      "heading": "Results & Impact",
-      "intro": "The design system transformed how our organization approached product development, resulting in significant improvements in efficiency, consistency, and user experience quality.",
-      "metrics": [
-        {
-          "value": "43%",
-          "label": "Reduction in design-to-development time",
-          "chartProgress": 43
-        },
-        {
-          "value": "84%",
-          "label": "Improvement in accessibility compliance",
-          "chartProgress": 84
-        },
-        {
-          "value": "79%",
-          "label": "Of product teams now using the system",
-          "chartProgress": 79
+          "heading": "Results & Impact",
+          "intro": "Real analytics data from the site shows a clear turning point following the mid 2026 content expansion, with both the volume and quality of traffic improving significantly.",
+          "metrics": [
+            {
+              "value": "6x",
+              "label": "Increase in UK site visits following the July content launch",
+              "chartProgress": 60
+            },
+            {
+              "value": "79%",
+              "label": "Of July pageviews came from the UK, the client's core target market",
+              "chartProgress": 79
+            },
+            {
+              "value": "13x",
+              "label": "Increase in average pages viewed per visit during peak engagement",
+              "chartProgress": 65
+            }
+          ],
+          "additionalOutcomesTitle": "Additional Outcomes",
+          "additionalOutcomes": [
+            "Traffic became increasingly concentrated in the UK following launch, aligning closely with the client's actual target market rather than incidental global traffic",
+            "Visitors browsed significantly more pages per session after the expansion, suggesting the new content and gallery structure held attention rather than causing early drop off",
+            "The success of the initial launch led the client to expand the project scope, commissioning a custom built booking system shortly after"
+          ]
         }
-      ],
-      "additionalOutcomesTitle": "Additional Outcomes",
-      "additionalOutcomes": [
-        "Unified user experience across all enterprise products",
-        "Established design system governance and maintenance processes",
-        "Created comprehensive accessibility training program",
-        "Reduced component recreation by 80%",
-        "Improved cross-team collaboration and communication"
-      ]
-    }
   },
   "sidebar": {
     "title": "Contents",
