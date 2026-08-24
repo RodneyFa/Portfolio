@@ -25,8 +25,7 @@ class DataLoader {
         // Auto-detect base path based on current location
         // If we're in a subdirectory (like work/), use '../data/', otherwise 'data/'
         const path = window.location.pathname;
-        const isInSubdirectory = path.split('/').filter(p => p && p.includes('.html')).length > 0 &&
-                                 path.split('/').slice(0, -1).some(p => p && p !== '');
+        const isInSubdirectory = path.split('/').includes('work');
         this.basePath = isInSubdirectory ? '../data/' : 'data/';
     }
 

@@ -16,8 +16,8 @@ async function initCaseStudyContent() {
     const currentPath = window.location.pathname;
     let caseStudyId = null;
 
-    if (currentPath.includes('design-system')) {
-        caseStudyId = 'design-system';
+    if (currentPath.includes('simshot-photography-webpage')) {
+        caseStudyId = 'simshot-photography-webpage';
     } else if (currentPath.includes('product-suite')) {
         caseStudyId = 'product-suite';
     } else if (currentPath.includes('ai-strategy')) {
