@@ -1,6 +1,16 @@
 {
   "experience": [
-     {
+    {
+      "company": "Wepply",
+      "location": "Remote",
+      "title": "SOFTWARE DEVELOPMENT INTERN",
+      "dates": "03/2026 - 06/2026",
+      "startDate": "2026-03",
+      "endDate": "2026-06",
+      "description": "Built responsive front-end interfaces for a Learning Management System using Python, React, JavaScript, Tailwind CSS, and HTML/CSS. Developed employee pages displaying course information, lesson content, and competency-related data based on UX team designs in Figma. Reworked page structure so multiple pages could pull from one shared data source instead of relying on duplicated static data. Created a clearer front-end data structure that made it easier for a teammate to connect the interface to backend API endpoints, and consumed REST API endpoints to retrieve and display dynamic employee training data. Contributed to agile delivery across an eight-week internship structured into three sprints, participating in sprint planning, stand-ups, blocker discussions, and progress reviews. Used Git and GitHub for team collaboration, including commits, feature branches, and pull requests. Led the development team for one week, organising meetings, assigning Jira tasks, and presenting progress updates on the team's behalf. Used ChatGPT and Claude to support research, debugging, and implementation speed, while testing outputs manually and correcting issues independently.",
+      "featured": true
+    },
+    {
       "company": "Simshot photography ",
       "location": "Leicester,UK",
       "title": "PHOTOGRAPHER AND CONTENT CREATOR",
@@ -10,7 +20,7 @@
       "description": "Managed large volumes of digital files by implementing structured naming, tagging, and metadata systems, establishing efficient and reliable data-handling workflows. Improved productivity by using batch-processing tools to automate repetitive tasks, while optimising images for web performance and overall user experience. Maintained and iterated on a personal portfolio website, gaining hands-on exposure to front-end design and digital content systems. Worked directly with clients to gather requirements, deliver tailored solutions, and maintain clear, professional communication throughout each project.",
       "featured": true
     },
-       {
+    {
       "company": "Topps Tiles ",
       "location": "Leicester,UK",
       "title": "WAREHOUSE OPERATIVE",
@@ -29,17 +39,6 @@
       "endDate": "2022-03",
       "description": "Handled patient interactions end to end by accurately entering and maintaining data within CRM systems while adhering to strict confidentiality standards. Assessed caller needs in real time, using analytical judgment to resolve routine enquiries and escalate more complex cases appropriately. Adjusted communication style based on individual patient requirements to ensure clarity and reassurance, contributing to strong performance and achieving the highest utilisation rate within the team during the first week.",
       "featured": true
-    },
-    {
-      "company": "First Love Church",
-      "location": "Leiceter, UK",
-      "title": "SOUND ENGINEER (VOLUNTEER)",
-      "dates": "06/2018 - PRESENT",
-      "startDate": "2018-06",
-      "endDate": null,
-      "description": "Provided technical support for audio and visual systems during live events, setting up and managing both digital and analogue equipment to ensure smooth operation. Quickly diagnosed and resolved equipment issues under time pressure, demonstrating strong problem-solving ability, technical competence, and a structured, methodical approach to workflow management.",
-      "featured": true
     }
- 
   ]
 }
