@@ -48,7 +48,7 @@ class ParticleSystem {
             },
             dark: {
                 accent: { particle: 'rgba(234, 88, 12, 0.8)', connection: 'rgba(234, 88, 12, 0.5)' },
-                greys: { particle: 'rgba(64, 64, 64, 0.8)', connection: 'rgba(64, 64, 64, 0.5)' }
+                greys: { particle: 'rgba(0, 226, 102, 0.8)', connection: 'rgba(0, 226, 102, 0.5)' }
             }
         };
 

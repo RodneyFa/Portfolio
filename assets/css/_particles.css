@@ -341,7 +341,7 @@
     border-color: #0f0f0f;
 }
 
-.chip-grey {
+.chip-green {
     background: #d4d4d4;
     color: #d4d4d4;
 }
@@ -529,9 +529,9 @@
     color: #ea580c;
 }
 
-[data-theme="dark"] .chip-grey {
-    background: #404040;
-    color: #404040;
+[data-theme="dark"] .chip-green {
+    background: rgba(0, 226, 102, 0.8);
+    color: rgba(0, 226, 102, 0.8);
 }
 
 [data-theme="dark"] .chip-accent {
