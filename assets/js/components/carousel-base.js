@@ -26,6 +26,7 @@ class CarouselDrag {
         this.currentX = 0;
         this.dragDistance = 0;
         this.startTime = 0;
+        this.hasMoved = false;
 
         // Transition guard to prevent drag during slide changes
         this.isTransitioning = false;
@@ -55,6 +56,17 @@ class CarouselDrag {
         this.container.addEventListener('dragstart', (e) => e.preventDefault());
         this.container.style.userSelect = 'none';
         this.container.style.touchAction = 'pan-y'; // Allow vertical scrolling
+
+        // Suppress the click (e.g. on a linked slide) that follows a swipe/drag
+        this.container.addEventListener('click', this.handleClick.bind(this), true);
+    }
+
+    handleClick(e) {
+        if (this.hasMoved) {
+            e.preventDefault();
+            e.stopPropagation();
+            this.hasMoved = false;
+        }
     }
 
     getEventX(e) {
@@ -72,6 +84,7 @@ class CarouselDrag {
         }
 
         this.isDragging = true;
+        this.hasMoved = false;
         this.startX = this.getEventX(e);
         this.currentX = this.startX;
         this.startTime = Date.now();
@@ -90,6 +103,10 @@ class CarouselDrag {
 
         this.currentX = this.getEventX(e);
         this.dragDistance = this.currentX - this.startX;
+
+        if (Math.abs(this.dragDistance) > 5) {
+            this.hasMoved = true;
+        }
 
         // Calculate the base position for current slide
         const slideWidth = this.container.offsetWidth;
