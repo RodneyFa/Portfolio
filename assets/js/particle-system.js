@@ -28,7 +28,7 @@ class ParticleSystem {
             particleCount: isMobile ? 200 : 300, // 200 on mobile, 300 on desktop
             connectionDistance: 150,
             mouseRadius: 150,
-            colorScheme: 'greys', // 'accent' or 'greys'
+            colorScheme: 'accent', // 'accent' or 'greys'
             colorStrength: 1.0, // 0.3 to 1.5
             interactionMode: 'attract', // 'attract', 'repel', or 'static'
             speed: 1.0,
@@ -480,7 +480,7 @@ class ParticleSystem {
             particleCount: isMobile ? 200 : 300, // 200 on mobile, 300 on desktop
             connectionDistance: 150,
             mouseRadius: 150,
-            colorScheme: 'greys',
+            colorScheme: 'accent',
             colorStrength: 1.0,
             interactionMode: 'attract',
             speed: 1.0,
@@ -1056,7 +1056,7 @@ class ParticleControlPanel {
 
         // Reset radio buttons
         document.querySelectorAll('[name="colorScheme"]').forEach(btn => {
-            btn.checked = btn.value === 'greys';
+            btn.checked = btn.value === 'accent';
         });
 
         document.querySelectorAll('[name="interactionMode"]').forEach((btn, index) => {
