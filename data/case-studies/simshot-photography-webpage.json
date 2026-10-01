@@ -3,16 +3,16 @@
   "sections": {
     "overview": {
       "heading": "Overview",
-      "content": "I built a fully custom, static website for a client entering the digital space for the first time, with the freedom to shape the project around deep research into their business and customers. The result is a polished, immersive site that guides visitors from landing page to booking with intuitive simplicity using photography, layout, and colour harmony to communicate the premium quality of the client's service at every step."
+      "content": "I built a fully custom, static website for my own photography business, SimShot Photography, entering the digital space for the first time, with the freedom to shape the project around deep research into my business and customers. The result is a polished, immersive site that guides visitors from landing page to booking with intuitive simplicity using photography, layout, and colour harmony to communicate the premium quality of my service at every step."
     },
   "challenge": {
     "heading": "The Challenge",
-    "intro": "The client was new to having a web presence and didn't come with a defined brief. There was no existing site, brand documentation, or clear technical requirements to build from. This gave me broad creative and strategic scope, but it also meant the direction of the entire project depended on research I'd need to do myself.",
+    "intro": "My business was new to having a web presence and there was no external client to bring a defined brief. There was no existing site, brand documentation, or clear technical requirements to build from. This gave me broad creative and strategic scope, but it also meant the direction of the entire project depended on research I'd need to do myself.",
     "highlightTitle": "Key Challenges",
     "keyPoints": [
       "No existing website or brand assets to reference starting from a blank slate",
-      "Client unfamiliar with web design, making it difficult to gather specific requirements upfront",
-      "Needed to independently research the client's business and target customers to define the site's direction",
+      "No external client to gather requirements from, meaning every decision about direction and priorities had to be self-defined while also running the business",
+      "Needed to independently research my own business and target customers to define the site's direction",
       "Balancing simplicity in the booking flow with a premium, elevated brand feel two goals that can easily work against each other",
       "Translating an intangible goal (a 'premium, high-quality' impression) into concrete design decisions around colour, typography, and layout"
     ]
@@ -23,25 +23,25 @@
         "approaches": [
               {
                 "title": "Research Led Visual Direction",
-                "description": "I used the client's existing black and white logo as the starting point for the site's colour direction, then researched the client's industry, competitors, and target customers to understand what a premium experience should feel like in this space. I introduced gold as an accent colour to elevate the existing black and white palette, giving the site a sense of elegance and premium quality. AI tools helped accelerate this exploration, which I then refined into a cohesive visual identity built around elegance, boldness, and sophistication."
+                "description": "I used my business's existing black and white logo as the starting point for the site's colour direction, then researched my industry, competitors, and target customers to understand what a premium experience should feel like in this space. I introduced gold as an accent colour to elevate the existing black and white palette, giving the site a sense of elegance and premium quality. AI tools helped accelerate this exploration, which I then refined into a cohesive visual identity built around elegance, boldness, and sophistication."
               },
               {
                 "title": "Simplicity in the User Journey",
-                "description": "The site's core function needed to be effortless: getting a visitor from the landing page to booking the client's service with as little friction as possible. I kept the site architecture minimal and the booking flow intuitive, avoiding anything that would distract from that single clear path."
+                "description": "The site's core function needed to be effortless: getting a visitor from the landing page to booking my service with as little friction as possible. I kept the site architecture minimal and the booking flow intuitive, avoiding anything that would distract from that single clear path."
               },
               {
                 "title": "Building Trust Through Social Proof",
-                "description": "To give visitors confidence that the client's business could deliver on what it promised, I incorporated testimonials throughout the site. This helped convey the business's stature and reputation, reassuring potential customers before they committed to booking."
+                "description": "To give visitors confidence that my business could deliver on what it promised, I incorporated testimonials throughout the site. This helped convey the business's stature and reputation, reassuring potential customers before they committed to booking."
               },
               {
                 "title": "Premium Feel Through Detail",
-                "description": "To communicate the quality of the client's work without relying on text alone, I built the experience around the client's own photography, paired with considered typography, calligraphy, and colour harmony throughout. Every visual choice was made to reinforce a sense of premium craftsmanship as the user moved through the site."
+                "description": "To communicate the quality of my work without relying on text alone, I built the experience around my own photography, paired with considered typography, calligraphy, and colour harmony throughout. Every visual choice was made to reinforce a sense of premium craftsmanship as the user moved through the site."
               }
             ]
       },
       "process": {
           "heading": "Design Process",
-          "intro": "The project was built in two distinct phases roughly two months apart: an initial scaffold establishing the core structure and design system, followed by a content and functionality expansion once real client photography and booking needs were finalised.",
+          "intro": "The project was built in two distinct phases roughly two months apart: an initial scaffold establishing the core structure and design system, followed by a content and functionality expansion once real photography from my own shoots and booking needs were finalised.",
           "steps": [
                 {
                   "number": 1,
@@ -61,12 +61,12 @@
                 {
                   "number": 4,
                   "title": "Content Expansion",
-                  "description": "After the initial scaffold, I paused before returning roughly two months later to build out the Weddings and Graduations pages, incorporate real client photography, and add testimonials. This gap allowed the core structure to be proven out before investing in content heavy pages."
+                  "description": "After the initial scaffold, I paused before returning roughly two months later to build out the Weddings and Graduations pages, incorporate real photography from my own shoots, and add testimonials. This gap allowed the core structure to be proven out before investing in content heavy pages."
                 },
                 {
                   "number": 5,
                   "title": "Custom Booking System",
-                  "description": "The site initially relied on an external booking link. I later replaced this with a custom built booking page backed by Firebase, giving the client a fully integrated booking experience rather than sending customers off site to complete it."
+                  "description": "The site initially relied on an external booking link. I later replaced this with a custom built booking page backed by Firebase, giving my customers a fully integrated booking experience rather than sending them off site to complete it."
                 }
           ]
     },
@@ -81,7 +81,7 @@
             },
             {
               "value": "79%",
-              "label": "Of July pageviews came from the UK, the client's core target market",
+              "label": "Of July pageviews came from the UK, my core target market",
               "chartProgress": 79
             },
             {
@@ -92,9 +92,9 @@
           ],
           "additionalOutcomesTitle": "Additional Outcomes",
           "additionalOutcomes": [
-            "Traffic became increasingly concentrated in the UK following launch, aligning closely with the client's actual target market rather than incidental global traffic",
+            "Traffic became increasingly concentrated in the UK following launch, aligning closely with my actual target market rather than incidental global traffic",
             "Visitors browsed significantly more pages per session after the expansion, suggesting the new content and gallery structure held attention rather than causing early drop off",
-            "The success of the initial launch led the client to expand the project scope, commissioning a custom built booking system shortly after"
+            "The success of the initial launch led me to expand the project scope, building a custom booking system shortly after"
           ]
         }
   },

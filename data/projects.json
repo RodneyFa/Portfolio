@@ -4,7 +4,7 @@
       "id": "simshot-photography-webpage",
       "title": "SimShot Photography Website",
       "subtitle": "Creating web-apps that are mordern with simple achitecture for easy maintainance",
-      "description": "Built a Web-app for a client that photographs weddings and events. Designed, developed, and launched a modern web-app that streamlined client interactions and showcased their portfolio, resulting in increased bookings and improved customer satisfaction.",
+      "description": "Built a web-app for my own photography business, which shoots weddings and events. Designed, developed, and launched a modern web-app that streamlined customer interactions and showcased my portfolio, resulting in increased bookings and improved customer satisfaction.",
       "url": "simshot-photography-webpage.html",
       "ariaLabel": "View SimShot Photography Website Case Study",
       "category": "SimShot Photography Website",
@@ -16,8 +16,8 @@
       },
       "metrics": {
         "role": "UX Director / Designer",
-        "timeline": "18 months",
-        "team": "2 UX, 2 Devs"
+        "timeline": "18 months"
+        
       },
       "featuredImages": [
         { "filename": "design-system-featured-1", "alt": "Enterprise design system overview" },
