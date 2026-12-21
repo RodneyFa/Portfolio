@@ -1,9 +1,9 @@
-# Jerimy Brown - UX Portfolio
+# Rodney Fata - UX Portfolio
 
 A modern UX portfolio showcasing design work with sophisticated glassmorphism effects, interactive particle systems, and intelligent temperature-based theming.
 
 ## 🚀 Live Demo
-[View Portfolio](https://www.jerimybrown.com)
+[View Portfolio](https://www.rodneyfa.com)
 
 ## ✨ Features
 
